@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "任务完成通知",
+    "description": "主会话回合正常完成时显示 Windows 置顶桌面弹窗，包含会话标题和最后回复节选。可选子代理、异常结束和静音；仅支持 Windows，通知与设置目前为中文。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

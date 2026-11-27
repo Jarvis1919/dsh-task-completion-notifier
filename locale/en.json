@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Task completion notifications",
+    "description": "Shows a Windows desktop popup with the session title and final-reply excerpt when a main-session turn completes normally. Optional subagent and incomplete-turn notifications and silent mode. Windows only; notifications and settings are currently in Chinese.",
+    "detail": "docs/DETAIL.md"
+  }
+}

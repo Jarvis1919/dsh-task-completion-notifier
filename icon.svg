@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="title desc">
+  <title id="title">Task completion notification</title>
+  <desc id="desc">A bell with a completion check mark</desc>
+  <defs>
+    <linearGradient id="bell-fill" x1="9" y1="6" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69b9ff"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 5c-5.2 0-9 4.2-9 9.5v6L5 24.7c-.8 1.1-.1 2.8 1.4 2.8h23.2c1.5 0 2.2-1.7 1.4-2.8l-3-4.2v-6C28 9.2 22.2 5 17 5Z" fill="url(#bell-fill)"/>
+  <path d="M13.5 29.5c.7 2 2.1 3 4 3s3.3-1 4-3h-8Z" fill="#05909d"/>
+  <circle cx="26" cy="25" r="7.5" fill="#16a34a"/>
+  <path d="m22.2 25 2.6 2.6 5-5.2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "name": "dsh-task-completion-notifier",
+  "version": "1.0.2",
+  "description": "Shows a Windows desktop popup when a DeepSeek Harness turn completes.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "icon": "./icon.svg",
+  "author": "Jarvis1919",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jarvis1919/dsh-task-completion-notifier.git"
+  },
+  "homepage": "https://github.com/Jarvis1919/dsh-task-completion-notifier#readme",
+  "bugs": {
+    "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notification",
+    "windows",
+    "desktop-notifications",
+    "wpf"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "os": [
+    "win32"
+  ],
+  "files": [
+    "index.js",
+    "lib/",
+    "locale/",
+    "docs/",
+    "assets/",
+    "test/",
+    "windows-toast.ps1",
+    "cordis.patch.yml",
+    "icon.svg",
+    "screenshots.json",
+    "README*.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "check": "node --check index.js && node --check lib/notification.js && node --check lib/windows-toast.js && node --check test/manual-toast.js",
+    "test": "node --test test/notification.test.js test/package.test.js",
+    "test:manual": "node test/manual-toast.js"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.5"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.2 || >=3.18.6-alpha.2 <4.0.0"
+  }
+}
